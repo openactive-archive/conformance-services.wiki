@@ -1,7 +1,7 @@
-As the name indicates, Dataset JSON objects point to datasets.
+As the name indicates, Dataset Directory JSON objects point to datasets.
 
-* they cannot point upwards to Directory JSON objects
-* they cannot point laterally to other Dataset JSON objects
+* they cannot point upwards to Top-Level Directory JSON objects
+* they cannot point laterally to other Dataset Directory JSON objects
 * they cannot point downwards directly to leaf nodes
 
 ```
