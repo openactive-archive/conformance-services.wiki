@@ -1,7 +1,7 @@
 In this scenario, we start with a single feed consisting of `SessionSeries` specifying an `EventSchedule`. We normalise this to two `ScheduledSession`s.
 
 ## Before normalisation
-
+```
 "items": [{
   "state": "updated",
   "kind": "SessionSeries",
@@ -107,6 +107,6 @@ In this scenario, we start with a single feed consisting of `SessionSeries` spec
     }]
   }
 }]
-
+```
 ## After normalisation
 
