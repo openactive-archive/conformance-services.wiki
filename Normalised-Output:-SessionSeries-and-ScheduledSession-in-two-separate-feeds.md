@@ -137,7 +137,10 @@ Note that the transformation here consists of:
   "id": "bzncxfzk8oe",
   "modified": 1574378246837,
   "provenanceInformation" : {
-    "feedUrl" : "https://playwaze.com/OpenData/ScheduledSessions",
+    "feedUrl" : [
+        "https://playwaze.com/OpenData/ScheduledSessions", 
+        "https://playwaze.com/OpenData/SessionSeries"
+    ],
     "publisherDescription": "Playwaze Events, Session Series, Scheduled Sessions and On Demand Event"
   },
   "data": {
