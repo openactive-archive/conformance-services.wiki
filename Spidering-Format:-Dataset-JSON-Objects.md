@@ -1,9 +1,4 @@
-Dataset JSON objects list URLs pointing to data feeds, along with providing some descriptive metadata regarding these feeds.
-
-They cannot:
-
-* point upwards, to Dataset Directory or Top-Level Directory JSON objects
-* point laterally, to other Dataset JSON objects
+Dataset JSON objects list URLs pointing to data feeds, along with providing some descriptive metadata regarding these feeds. This is the only use to which they may be put; they cannot point upwards to DataCatalogs.
 
 ## Example
 
