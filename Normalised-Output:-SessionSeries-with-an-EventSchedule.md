@@ -118,7 +118,11 @@ In this scenario, we start with a single feed consisting of `SessionSeries` spec
     "kind": "ScheduledSession",
     "id": "https://bookwhen.com/bouncebishopsstortford/e/ev-sqxe-20190319093000?r=oa",
     "modified": 1567591173,
-    "data": {
+      "provenanceInformation" : {
+        "feedUrl" : ["https://bookwhen.com/api/openactive/sessionseries"],
+        "publisherDescription": "Bookwhen Fitness Event Data"
+      },
+     "data": {
       "@context": [
         "https://openactive.io/",
         "https://openactive.io/ns-beta"
@@ -127,10 +131,6 @@ In this scenario, we start with a single feed consisting of `SessionSeries` spec
       "@id": "https://bookwhen.com/api/openactive/sessionseries/48ew6f4x34j7",
       "name": "Bounce in Bishops Stortford - Child Friendly",
       "description": "Bookings can be transferred up to 48hrs prior to class start for another class within 2 weeks (of same value at same location). Go to your email confirmation: View booking > Ticket Options > Change Date. Please note 'Bring a Friend' tickets types cannot be transferred or split once booked. 'Child friendly' means you can bring kids into the studio. 'Blast' classes are 45 minute sessions including hand weights. 'Bambino' classes are specifically for children. 'Balance' classes are yoga based sessions. Some sessions feature strobe lighting.",
-      "provenanceInformation" : {
-        "feedUrl" : ["https://bookwhen.com/api/openactive/sessionseries"],
-        "publisherDescription": "Bookwhen Fitness Event Data"
-      },
       "url": "https://bookwhen.com/bouncebishopsstortford?r=oa",
       "activity": [
         {
