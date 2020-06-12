@@ -1,7 +1,7 @@
-Directory JSON objects contain pointers only to:
+Top-Level Directory JSON objects contain pointers only to:
 
-* Dataset JSON objects
-* Other Directory JSON objects
+* Dataset Directory JSON objects
+* Other Top-Level Directory JSON objects
 
 That is to say, Directory JSON objects cannot point directly to leaf nodes.
 
