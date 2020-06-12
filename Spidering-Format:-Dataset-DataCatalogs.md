@@ -1,8 +1,4 @@
-As the name indicates, Dataset Directory JSON objects point to datasets.
-
-* they cannot point upwards to Top-Level Directory JSON objects
-* they cannot point laterally to other Dataset Directory JSON objects
-* they cannot point downwards directly to leaf nodes
+As the name indicates, Dataset DataCatalogs point to datasets. Note that, in formal terms, the only difference between Dataset DataCatalogs and Top-Level DataCatalogs is that the former uses the `datasets` attribute, while the latter uses `hasPart`.
 
 ```
 {
