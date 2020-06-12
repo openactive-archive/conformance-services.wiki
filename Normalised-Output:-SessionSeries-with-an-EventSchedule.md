@@ -108,5 +108,186 @@ In this scenario, we start with a single feed consisting of `SessionSeries` spec
   }
 }]
 ```
+
 ## After normalisation
 
+```
+"items": [
+  {
+    "state": "updated",
+    "kind": "ScheduledSession",
+    "id": "https://bookwhen.com/bouncebishopsstortford/e/ev-sqxe-20190319093000?r=oa",
+    "modified": 1567591173,
+    "data": {
+      "@context": [
+        "https://openactive.io/",
+        "https://openactive.io/ns-beta"
+      ],
+      "@type": "ScheduledSession",
+      "@id": "https://bookwhen.com/api/openactive/sessionseries/48ew6f4x34j7",
+      "name": "Bounce in Bishops Stortford - Child Friendly",
+      "description": "Bookings can be transferred up to 48hrs prior to class start for another class within 2 weeks (of same value at same location). Go to your email confirmation: View booking > Ticket Options > Change Date. Please note 'Bring a Friend' tickets types cannot be transferred or split once booked. 'Child friendly' means you can bring kids into the studio. 'Blast' classes are 45 minute sessions including hand weights. 'Bambino' classes are specifically for children. 'Balance' classes are yoga based sessions. Some sessions feature strobe lighting.",
+      "provenanceInformation" : {
+        "feedUrl" : ["https://bookwhen.com/api/openactive/sessionseries"],
+        "publisherDescription": "Bookwhen Fitness Event Data"
+      },
+      "url": "https://bookwhen.com/bouncebishopsstortford?r=oa",
+      "activity": [
+        {
+          "@id": "https://openactive.io/activity-list#94ab96ff-c17d-4f20-a2fc-234f0b4bfb54",
+          "@type": "Concept",
+          "prefLabel": "Bounce",
+          "inScheme": "https://openactive.io/activity-list"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Early Bird",
+          "description": "Book at least 7 days in advance and save.",
+          "price": 6,
+          "priceCurrency": "GBP",
+          "@type": "Offer"
+        },
+        {
+          "name": "Bring A Friend",
+          "description": "Valid for 2 spaces at the same session.\nNote: non-amendable ticket once booked.",
+          "price": 13,
+          "priceCurrency": "GBP",
+          "@type": "Offer",
+          "beta:groupTicket": {
+            "beta:minPeople": 2,
+            "beta:maxPeople": 2
+          }
+        },
+        {
+          "name": "Single Session",
+          "description": "Valid for 1 space at 1 session.",
+          "price": 6,
+          "priceCurrency": "GBP",
+          "@type": "Offer"
+        }
+      ],
+      "genderRestriction": "https://openactive.io/NoRestriction",
+      "maximumAttendeeCapacity": 13,
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "beta:formattedDescription": "<ul>\n<li>Bookings can be transferred up to 48hrs prior to class start for another class within 2 weeks (of same value at same location). Go to your email confirmation: View booking &gt; Ticket Options &gt; Change Date.</li>\n<li>Please note 'Bring a Friend' tickets types cannot be transferred or split once booked.</li>\n<li>'Child friendly' means you can bring kids into the studio.</li>\n<li>'Blast' classes are 45 minute sessions including hand weights.</li>\n<li>'Bambino' classes are specifically for children.</li>\n<li>'Balance' classes are yoga based sessions.</li>\n<li>Some sessions feature strobe lighting.</li>\n</ul>\n",
+      "organizer": {
+        "@type": "Organization",
+        "@id": "https://bookwhen.com/api/openactive/organizers/rzt4oz8h0tb6",
+        "beta:website": "https://bouncefitbody.com",
+        "name": "​(( BOUNCE ))™",
+        "email": "bounce@bouncefitbody.com"
+      },
+      "location": {
+        "@id": "https://bookwhen.com/api/openactive/locations/q5wj7x09uvu1",
+        "@type": "Place",
+        "name": "Thorley Community Centre",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Friedberg Avenue",
+          "postalCode": "CM23 4RF",
+          "addressLocality": "Bishop's Stortford"
+        },
+        "geo": {
+          "type": "GeoCoordinates",
+          "latitude": 51.8611888,
+          "longitude": 0.1421689
+        }
+      },
+      "startDate": "2017-03-26T09:30:00Z",
+      "endDate": "2017-03-26T10:30:00Z",
+      "duration": "PT1H",
+      "beta:scheduleTimezone": "Europe/London",
+      "eventStatus": "https://schema.org/EventScheduled"
+    }
+  },
+  {
+    {
+      "state": "updated",
+      "kind": "ScheduledSession",
+      "id": "https://bookwhen.com/bouncebishopsstortford/e/ev-sqxe-20190326093000?r=oa",
+      "modified": 1567591173,
+      "data": {
+        "@context": [
+          "https://openactive.io/",
+          "https://openactive.io/ns-beta"
+        ],
+        "@type": "ScheduledSession",
+        "@id": "https://bookwhen.com/api/openactive/sessionseries/48ew6f4x34j7",
+        "name": "Bounce in Bishops Stortford - Child Friendly",
+        "description": "Bookings can be transferred up to 48hrs prior to class start for another class within 2 weeks (of same value at same location). Go to your email confirmation: View booking > Ticket Options > Change Date. Please note 'Bring a Friend' tickets types cannot be transferred or split once booked. 'Child friendly' means you can bring kids into the studio. 'Blast' classes are 45 minute sessions including hand weights. 'Bambino' classes are specifically for children. 'Balance' classes are yoga based sessions. Some sessions feature strobe lighting.",
+        "provenanceInformation" : {
+          "feedUrl" : ["https://bookwhen.com/api/openactive/sessionseries"],
+          "publisherDescription": "Bookwhen Fitness Event Data"
+        },
+        "url": "https://bookwhen.com/bouncebishopsstortford?r=oa",
+        "activity": [
+          {
+            "@id": "https://openactive.io/activity-list#94ab96ff-c17d-4f20-a2fc-234f0b4bfb54",
+            "@type": "Concept",
+            "prefLabel": "Bounce",
+            "inScheme": "https://openactive.io/activity-list"
+          }
+        ],
+        "offers": [
+          {
+            "name": "Early Bird",
+            "description": "Book at least 7 days in advance and save.",
+            "price": 6,
+            "priceCurrency": "GBP",
+            "@type": "Offer"
+          },
+          {
+            "name": "Bring A Friend",
+            "description": "Valid for 2 spaces at the same session.\nNote: non-amendable ticket once booked.",
+            "price": 13,
+            "priceCurrency": "GBP",
+            "@type": "Offer",
+            "beta:groupTicket": {
+              "beta:minPeople": 2,
+              "beta:maxPeople": 2
+            }
+          },
+          {
+            "name": "Single Session",
+            "description": "Valid for 1 space at 1 session.",
+            "price": 6,
+            "priceCurrency": "GBP",
+            "@type": "Offer"
+          }
+        ],
+        "genderRestriction": "https://openactive.io/NoRestriction",
+        "maximumAttendeeCapacity": 13,
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "beta:formattedDescription": "<ul>\n<li>Bookings can be transferred up to 48hrs prior to class start for another class within 2 weeks (of same value at same location). Go to your email confirmation: View booking &gt; Ticket Options &gt; Change Date.</li>\n<li>Please note 'Bring a Friend' tickets types cannot be transferred or split once booked.</li>\n<li>'Child friendly' means you can bring kids into the studio.</li>\n<li>'Blast' classes are 45 minute sessions including hand weights.</li>\n<li>'Bambino' classes are specifically for children.</li>\n<li>'Balance' classes are yoga based sessions.</li>\n<li>Some sessions feature strobe lighting.</li>\n</ul>\n",
+        "organizer": {
+          "@type": "Organization",
+          "@id": "https://bookwhen.com/api/openactive/organizers/rzt4oz8h0tb6",
+          "beta:website": "https://bouncefitbody.com",
+          "name": "​(( BOUNCE ))™",
+          "email": "bounce@bouncefitbody.com"
+        },
+        "location": {
+          "@id": "https://bookwhen.com/api/openactive/locations/q5wj7x09uvu1",
+          "@type": "Place",
+          "name": "Thorley Community Centre",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Friedberg Avenue",
+            "postalCode": "CM23 4RF",
+            "addressLocality": "Bishop's Stortford"
+          },
+          "geo": {
+            "type": "GeoCoordinates",
+            "latitude": 51.8611888,
+            "longitude": 0.1421689
+          }
+        },
+        "startDate": "2017-03-26T09:30:00Z",
+        "endDate": "2017-03-26T10:30:00Z",
+        "duration": "PT1H",
+        "beta:scheduleTimezone": "Europe/London",
+        "eventStatus": "https://schema.org/EventScheduled"
+      }
+    }]
+```
