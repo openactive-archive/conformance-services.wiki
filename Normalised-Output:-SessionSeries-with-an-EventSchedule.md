@@ -120,7 +120,7 @@ In this scenario, we start with a single feed consisting of `SessionSeries` spec
     "modified": 1567591173,
       "provenanceInformation" : {
         "feedUrl" : ["https://bookwhen.com/api/openactive/sessionseries"],
-        "publisherDescription": "Bookwhen Fitness Event Data"
+        "publisherName": "Bookwhen"
       },
      "data": {
       "@context": [
