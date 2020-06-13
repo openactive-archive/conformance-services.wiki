@@ -1,4 +1,5 @@
-## [Required Fields](https://github.com/openactive/conformance-services/wiki/Required-Fields)
+## Required Fields
+#### [Required Fields](https://github.com/openactive/conformance-services/wiki/Required-Fields)
 ## Spidering
 #### [Spidering Format](https://github.com/openactive/conformance-services/wiki/Spidering-Format)
 #### [Top-Level DataCatalogs](https://github.com/openactive/conformance-services/wiki/Spidering-Format:-Top-Level-DataCatalogs)
