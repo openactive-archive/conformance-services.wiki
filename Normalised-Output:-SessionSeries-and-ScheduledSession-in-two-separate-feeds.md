@@ -141,7 +141,7 @@ Note that the transformation here consists of:
         "https://playwaze.com/OpenData/ScheduledSessions", 
         "https://playwaze.com/OpenData/SessionSeries"
     ],
-    "publisherDescription": "Playwaze Events, Session Series, Scheduled Sessions and On Demand Event"
+    "publisherName": "Playwaze"
   },
   "data": {
     "@context": [
