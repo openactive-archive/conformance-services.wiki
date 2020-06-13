@@ -91,6 +91,7 @@ Properties that have values such as empty strings, `null`, or empty arrays, shou
 
 ## After Normalisation
 
+```
 {
   "state": "updated",
   "kind": "Event",
@@ -174,3 +175,4 @@ Properties that have values such as empty strings, `null`, or empty arrays, shou
     }
   }
 }
+```
