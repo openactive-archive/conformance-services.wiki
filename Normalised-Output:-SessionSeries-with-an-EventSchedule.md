@@ -1,5 +1,7 @@
 In this scenario, we start with a single feed consisting of `SessionSeries` specifying an `EventSchedule`. We normalise this to two `ScheduledSession`s.
 
+The reason this is expanded to only two `ScheduledSession`s is that many organisations only publish their data two weeks in advance; we therefore take this as a norm, rather than expanding indefinitely.
+
 ## Before normalisation
 ```
 "items": [{
