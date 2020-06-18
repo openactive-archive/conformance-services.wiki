@@ -194,8 +194,8 @@ In this scenario, we start with a single feed consisting of `SessionSeries` spec
           "longitude": 0.1421689
         }
       },
-      "startDate": "2017-03-26T09:30:00Z",
-      "endDate": "2017-03-26T10:30:00Z",
+      "startDate": "2017-03-09T09:30:00Z",
+      "endDate": "2017-03-09T10:30:00Z",
       "duration": "PT1H",
       "beta:scheduleTimezone": "Europe/London",
       "eventStatus": "https://schema.org/EventScheduled"
@@ -283,8 +283,8 @@ In this scenario, we start with a single feed consisting of `SessionSeries` spec
             "longitude": 0.1421689
           }
         },
-        "startDate": "2017-03-26T09:30:00Z",
-        "endDate": "2017-03-26T10:30:00Z",
+        "startDate": "2017-03-16T09:30:00Z",
+        "endDate": "2017-04-16T10:30:00Z",
         "duration": "PT1H",
         "beta:scheduleTimezone": "Europe/London",
         "eventStatus": "https://schema.org/EventScheduled"
