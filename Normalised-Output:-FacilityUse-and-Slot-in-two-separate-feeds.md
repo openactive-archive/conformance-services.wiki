@@ -1,4 +1,4 @@
-This is structurally similar to `[SessionSeries and ScheduledSession in Two Separate Feeds](https://github.com/openactive/conformance-services/wiki/Normalised-Output:-FacilityUse-and-Slot-in-two-separate-feeds)`. Note, however, that the original `Slot` typically contains much less information of its own, compared to the `ScheduledSession`. Correspondingly, more properties are transferred from the parent object to the final output `Slot`.
+This is structurally similar to [`SessionSeries and ScheduledSession in Two Separate Feeds`](https://github.com/openactive/conformance-services/wiki/Normalised-Output:-FacilityUse-and-Slot-in-two-separate-feeds). Note, however, that the original `Slot` typically contains much less information of its own, compared to the `ScheduledSession`. Correspondingly, more properties are transferred from the parent object to the final output `Slot`.
 
 Note that the use of the`kind`/`type` value `FacilityUse.Slot` is irregular, but out to be retained for validation reasons.
 
