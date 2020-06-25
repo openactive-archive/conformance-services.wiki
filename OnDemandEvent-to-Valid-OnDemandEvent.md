@@ -1,4 +1,4 @@
-This is a new `Event` type developed in response to the COVID-19 quarantine. `OnDemandEvent`s should be treated the same way as is described in the `Event to Valid Event` page: that is to say, no hierarchy is involved, and there is no flattening required. However, these still require validation and processing in the same manner as `Event`s.
+This is a new `Event` type developed in response to the COVID-19 quarantine. `OnDemandEvent`s should be treated the same way as is described in the `[Event to Valid Event](https://github.com/openactive/conformance-services/wiki/Normalised-Output:-Event-to-valid-Event)` page: that is to say, no hierarchy is involved, and there is no flattening required. However, these still require validation and processing in the same manner as `Event`s.
 
 ### OnDemandEvent example
 
