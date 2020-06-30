@@ -99,7 +99,8 @@ Properties that have values such as empty strings, `null`, or empty arrays, shou
   "modified": "2014-09-15T09:12:51.706+01:00",
   "provenanceInformation": {
     "feedUrl": ["https://www.goodgym.org/api/happenings"],
-    "publisherName": "GoodGym"
+    "publisherName": "GoodGym",
+    "parentId" : ""http://www.goodgym.org/api/happenings/hill-session-with-tom"
   },
   "data": {
     "@context": [
