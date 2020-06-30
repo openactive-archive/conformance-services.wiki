@@ -139,7 +139,7 @@ Note that the use of the`kind`/`type` value `FacilityUse.Slot` is irregular, but
     },
     "type": "Place"
   },
-  "type": "FacilityUse.Slot"
+  "type": "Slot"
 }
 
 ```
