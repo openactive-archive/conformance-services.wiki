@@ -33,6 +33,11 @@ This is a new `Event` type developed in response to the COVID-19 quarantine. `On
       "@type": "ImageObject",
       "url": "https://playcaddy.blob.core.windows.net/news/4cbbf46c-8252-4d14-84eb-1dbcf5d22fb1?sv=2018-03-28&sr=b&sig=3psmolPunZ4jC%2BBh0Cho7w7Tu1RM8rigkMrGFm6DoFQ%3D&se=2020-06-25T17%3A08%3A42Z&sp=r&rscd=attachment%3B%20filename%3Dunnamed.png"
     }],
+     "provenanceInformation" : {
+        "feedUrl" : ["https://playwaze.com/Book/"],
+        "publisherName": "Playwaze",
+        "parentId":["https://playwaze.com/Book/83969-A"]
+      },
     "isAccessibleForFree": true,
     "level": [
       "Beginner"
