@@ -69,7 +69,7 @@ Note that schedule expansions are performed only two weeks ahead of querytime.
   "modified": 1593083366,
   "data": {
     "@context": "https://openactive.io/",
-    "@type": "CourseInstanceSubEvent",
+    "@type": "Event",
     "@id": "http://api.cotech.no/api/v1/oa/1325/courses/311870/1",
     "duration": "PT30M",
     "endTime": "15:00",
@@ -114,7 +114,7 @@ Note that schedule expansions are performed only two weeks ahead of querytime.
   "modified": 1593083366,
   "data": {
     "@context": "https://openactive.io/",
-    "@type": "CourseInstanceSubEvent",
+    "@type": "Event",
     "@id": "http://api.cotech.no/api/v1/oa/1325/courses/311870/2",
     "duration": "PT30M",
     "endTime": "15:00",
