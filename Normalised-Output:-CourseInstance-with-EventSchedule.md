@@ -88,7 +88,7 @@ Note that schedule expansions are performed only two weeks ahead of querytime.
     "provenanceInformation": {
       "feedUrl": ["https://someservice.org/api/openactive/courses"],
       "publisherName": "SomeService",
-      "parentId": "http://api.cotech.no/api/v1/oa/1325/courses/311870"
+      "parentId": ["http://api.cotech.no/api/v1/oa/1325/courses/311870"]
     },
     "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
     "offers": [{
