@@ -82,7 +82,7 @@ Note that the use of the`kind`/`type` value `FacilityUse.Slot` is irregular, but
 ### After normalisation
 
 ```
-"items": {
+"items": [{
   "@context": "https://openactive.io/",
   "id": "https://lincsinspire-openactive.legendonlineservices.co.uk/api/facility-uses/10-3/events/d05b2453-0828-4d5e-a9c1-d1edd5080f43",
   "identifier": "d05b2453-0828-4d5e-a9c1-d1edd5080f43",
@@ -143,6 +143,6 @@ Note that the use of the`kind`/`type` value `FacilityUse.Slot` is irregular, but
     "type": "Place"
   },
   "type": "Slot"
-}
+}]
 
 ```
