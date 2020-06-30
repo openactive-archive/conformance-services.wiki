@@ -92,10 +92,13 @@ Note that the use of the`kind`/`type` value `FacilityUse.Slot` is irregular, but
   "duration": "PT40M",
   "provenanceInformation": {
     "feedUrl": [
-      "https://lincsinspire-openactive.legendonlineservices.co.uk/api/facility-uses/"
+      "https://lincsinspire-openactive.legendonlineservices.co.uk/api/facility-uses/",
+      "https://lincsinspire-openactive.legendonlineservices.co.uk/api/slots/"
     ],
     "publisherName": "lincsinspire",
-    "parentId": "https://lincsinspire-openactive.legendonlineservices.co.uk/api/facility-uses/10-3"
+    "parentId": ["https://lincsinspire-openactive.legendonlineservices.co.uk/api/facility-uses/10-3",
+                 ""https://lincsinspire-openactive.legendonlineservices.co.uk/api/facility-uses/10-3/events/d05b2453-0828-4d5e-a9c1-d1edd5080f43"" 
+    ]
   },
   "remainingUses": 2,
   "maximumUses": 2,
