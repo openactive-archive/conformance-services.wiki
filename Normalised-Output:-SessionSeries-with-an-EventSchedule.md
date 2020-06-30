@@ -120,10 +120,6 @@ The reason this is expanded to only two `ScheduledSession`s is that many organis
     "kind": "ScheduledSession",
     "id": "https://bookwhen.com/bouncebishopsstortford/e/ev-sqxe-20190319093000?r=oa",
     "modified": 1567591173,
-      "provenanceInformation" : {
-        "feedUrl" : ["https://bookwhen.com/api/openactive/sessionseries"],
-        "publisherName": "Bookwhen"
-      },
      "data": {
       "@context": [
         "https://openactive.io/",
@@ -135,8 +131,7 @@ The reason this is expanded to only two `ScheduledSession`s is that many organis
       "description": "Bookings can be transferred up to 48hrs prior to class start for another class within 2 weeks (of same value at same location). Go to your email confirmation: View booking > Ticket Options > Change Date. Please note 'Bring a Friend' tickets types cannot be transferred or split once booked. 'Child friendly' means you can bring kids into the studio. 'Blast' classes are 45 minute sessions including hand weights. 'Bambino' classes are specifically for children. 'Balance' classes are yoga based sessions. Some sessions feature strobe lighting.",
         "provenanceInformation" : {
           "feedUrl" : ["https://bookwhen.com/api/openactive/sessionseries"],
-          "publisherDescription": "Bookwhen Fitness Event Data",
-          "publisherId": "https://bookwhen.com/api/openactive/sessionseries/48ew6f4x34j7",
+          "publisherName": "Bookwhen",
           "parentId":["https://bookwhen.com/api/openactive/sessionseries/48ew6f4x34j7"]
         },
       "url": "https://bookwhen.com/bouncebishopsstortford?r=oa",
@@ -224,8 +219,7 @@ The reason this is expanded to only two `ScheduledSession`s is that many organis
         "@id": "https://bookwhen.com/api/openactive/sessionseries/48ew6f4x34j7",
         "provenanceInformation" : {
           "feedUrl" : ["https://bookwhen.com/api/openactive/sessionseries"],
-          "publisherDescription": "Bookwhen Fitness Event Data",
-          "publisherId": "https://bookwhen.com/api/openactive/sessionseries/48ew6f4x34j7",
+          "publisherName": "Bookwhen",
           "parentId":["https://bookwhen.com/api/openactive/sessionseries/48ew6f4x34j7"]
         },
         "name": "Bounce in Bishops Stortford - Child Friendly",
