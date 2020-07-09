@@ -2,7 +2,7 @@ In the case of this example (taken from a real feed), there is no need to squash
 
 In cases where the problem is structural (typically, that a string takes the place of a complex object), the string should be used to construct the complex object, as illustrated below. In cases where the difficulty is of a string for a simple datatype (for instance, instead of a `URL`) it should be preserved unchanged.
 
-Properties that are not defined in the specification, and do not have the `data:` prefix, should be wrapped in an 'invalidAttribute` object. 
+Properties that are not defined in the specification, and do not have the `beta:` prefix, should be wrapped in an 'invalidAttribute` object. 
 
 Properties that have values such as empty strings, `null`, or empty arrays, should be stripped from the normalised object, in accordance with the Opportunity specification.
 
