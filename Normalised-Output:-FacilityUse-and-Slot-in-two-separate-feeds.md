@@ -88,7 +88,10 @@ Note that the use of the`kind`/`type` value `FacilityUse.Slot` is irregular, but
   "id": "155569",
   "modified": 307799,
   "data": {
-  "@context": "https://openactive.io/",
+  "@context": [
+      "https://openactive.io/",
+      "https://openactive.io/ns-beta"
+  ],
   "id": "https://lincsinspire-openactive.legendonlineservices.co.uk/api/facility-uses/10-3/events/d05b2453-0828-4d5e-a9c1-d1edd5080f43",
   "identifier": "d05b2453-0828-4d5e-a9c1-d1edd5080f43",
   "facilityUse": "https://lincsinspire-openactive.legendonlineservices.co.uk/api/facility-uses/10-3",
