@@ -68,7 +68,10 @@ Note that schedule expansions are performed only two weeks ahead of querytime.
   "id": 3118701,
   "modified": 1593083366,
   "data": {
-    "@context": "https://openactive.io/",
+    "@context":  [
+      "https://openactive.io/",
+      "https://openactive.io/ns-beta"
+    ],
     "@type": "Event",
     "@id": "http://api.cotech.no/api/v1/oa/1325/courses/311870/1",
     "duration": "PT30M",
@@ -113,7 +116,10 @@ Note that schedule expansions are performed only two weeks ahead of querytime.
   "id": 3118702,
   "modified": 1593083366,
   "data": {
-    "@context": "https://openactive.io/",
+    "@context":  [
+      "https://openactive.io/",
+      "https://openactive.io/ns-beta"
+    ],
     "@type": "Event",
     "@id": "http://api.cotech.no/api/v1/oa/1325/courses/311870/2",
     "duration": "PT30M",
