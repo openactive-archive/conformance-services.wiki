@@ -136,15 +136,6 @@ Note that the transformation here consists of:
   "kind": "ScheduledSession",
   "id": "bzncxfzk8oe",
   "modified": 1574378246837,
-  "provenanceInformation" : {
-    "feedUrl" : [
-        "https://playwaze.com/OpenData/ScheduledSessions", 
-        "https://playwaze.com/OpenData/SessionSeries"
-    ],
-    "publisherName": "Playwaze",
-    "parentId": ["https://playwaze.com/SessionSeries/jifgh8dinma",
-                 "https://playwaze.com/SessionSeries/jifgh8dinma/ScheduledSession/bzncxfzk8oe"]
-  },
   "data": {
     "@context": [
       "https://openactive.io/",
@@ -153,6 +144,17 @@ Note that the transformation here consists of:
     "@type": "ScheduledSession",
     "@id": "https://playwaze.com/SessionSeries/jifgh8dinma/ScheduledSession/bzncxfzk8oe",
     "identifier": "bzncxfzk8oe",
+    "provenanceInformation" : {
+        "feedUrl" : [
+            "https://playwaze.com/OpenData/ScheduledSessions", 
+            "https://playwaze.com/OpenData/SessionSeries"
+        ],
+        "publisherName": "Playwaze",
+        "parentId": [
+            "https://playwaze.com/SessionSeries/jifgh8dinma",
+            "https://playwaze.com/SessionSeries/jifgh8dinma/ScheduledSession/bzncxfzk8oe"
+        ]
+     },
     "superEvent": "https://playwaze.com/SessionSeries/jifgh8dinma",
     "name": "No Strings Badminton and coaching Sessions - Thursday evenings 19:00 - 23:00",
     "description": "Sessions include a coaching session on basic skills for beginners and intermediate players.    Please pay at reception and hand in your reciept to the session organiser.",
