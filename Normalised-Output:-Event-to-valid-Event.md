@@ -99,8 +99,8 @@ Properties that have values such as empty strings, `null`, or empty arrays, shou
   "modified": "2014-09-15T09:12:51.706+01:00",
   "data": {
     "@context": [
-      "https://www.openactive.io/ns/oa.jsonld",
-      "https://www.openactive.io/ns-beta/oa.jsonld"
+      "https://openactive.io/",
+      "https://openactive.io/ns-beta"
     ],
     "type": "Event",
     "provenanceInformation": {
