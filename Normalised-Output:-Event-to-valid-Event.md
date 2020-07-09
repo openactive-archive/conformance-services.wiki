@@ -97,17 +97,17 @@ Properties that have values such as empty strings, `null`, or empty arrays, shou
   "kind": "Event",
   "id": 616,
   "modified": "2014-09-15T09:12:51.706+01:00",
-  "provenanceInformation": {
-    "feedUrl": ["https://www.goodgym.org/api/happenings"],
-    "publisherName": "GoodGym",
-    "parentId" : ["http://www.goodgym.org/api/happenings/hill-session-with-tom"]
-  },
   "data": {
     "@context": [
       "https://www.openactive.io/ns/oa.jsonld",
       "https://www.openactive.io/ns-beta/oa.jsonld"
     ],
     "type": "Event",
+    "provenanceInformation": {
+        "feedUrl": ["https://www.goodgym.org/api/happenings"],
+        "publisherName": "GoodGym",
+        "parentId" : ["http://www.goodgym.org/api/happenings/hill-session-with-tom"]
+    },
     "organizer": {
       "type": "Organization",
       "url": "http://www.goodgym.org/?utm_medium=openactive&utm_source=default",
