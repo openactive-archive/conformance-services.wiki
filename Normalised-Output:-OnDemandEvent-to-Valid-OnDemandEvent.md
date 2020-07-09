@@ -2,7 +2,7 @@ This is a new `Event` type developed in response to the COVID-19 quarantine. `On
 
 ### OnDemandEvent example
 
-*Note*: All attributes and values on this example are valid, so input to and output from the conformance-service should be identical.
+*Note*: All attributes and values on this example are valid, so input to and output from the conformance-service should be identical, *except* for the addition of `provenanceInformation`.
 
 ```
 {
